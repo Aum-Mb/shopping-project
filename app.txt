@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Discount = 15%
+=======
+Discount = 20%
+>>>>>>> main
